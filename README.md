@@ -20,14 +20,14 @@
 
 <h3 align="left">What I've Been Building:</h3>
 
-- **Cancellations, Refunds & Wallet Ledger:** Architected an end-to-end refund engine (1,100+ cases, AED 0.9M+) across 6 payment gateways with idempotent replay, webhook sync, and an append-only FEFO digital wallet ledger[cite: 1].
-- **BookMyDoc Telehealth Engine:** Engineered an in-house scheduling platform supporting 11,825+ bookings with slot holds, multi-coach routing, timezone-aware availability, and automated notifications[cite: 1].
-- **Nurse Live Tracking & Telemetry:** Built JWT-secured live-location tracking APIs for 600+ nurses, real-time FCM push notifications, and asynchronous AWS SQS pipelines ingesting wearable biometrics[cite: 1].
-- **GenAI Document Extraction:** Replaced AWS Textract with Gemini 2.5 Flash for automated Emirates ID parsing and legacy profile backfills[cite: 1].
+- **Cancellations, Refunds & Wallet Ledger:** Architected an end-to-end refund engine (1,100+ cases, AED 0.9M+) across 6 payment gateways with idempotent replay, webhook sync, and an append-only FEFO digital wallet ledger.
+- **BookMyDoc Telehealth Engine:** Engineered an in-house scheduling platform supporting 11,825+ bookings with slot holds, multi-coach routing, timezone-aware availability, and automated notifications.
+- **Nurse Live Tracking & Telemetry:** Built JWT-secured live-location tracking APIs for 600+ nurses, real-time FCM push notifications, and asynchronous AWS SQS pipelines ingesting wearable biometrics.
+- **GenAI Document Extraction:** Replaced AWS Textract with Gemini 2.5 Flash for automated Emirates ID parsing and legacy profile backfills.
 
 <h3 align="left">Repositories & Notes:</h3>
 <p align="left">
-  Here you'll find cloud-native projects like <b>AWS-EKS AppStack</b> alongside structured notes covering Backend Engineering, Databases, and DevOps[cite: 1]. They serve as a reference for my engineering journey and are open for anyone looking to deepen their understanding[cite: 1].
+  Here you'll find cloud-native projects like <b>AWS-EKS AppStack</b> alongside structured notes covering Backend Engineering, Databases, and DevOps. They serve as a reference for my engineering journey and are open for anyone looking to deepen their understanding.
   
 - Check out my <a href="https://github.com/SwatiVerma2?tab=repositories">repositories</a> for more insights.
 </p>
