@@ -1,4 +1,6 @@
-<img width="880" height="220" alt="banner" src="https://github.com/user-attachments/assets/072bdfd6-cc36-4d53-bd10-b1f69f4e4ff7" />
+<p align="center">
+  <img width="880" height="220" alt="banner" src="https://github.com/user-attachments/assets/072bdfd6-cc36-4d53-bd10-b1f69f4e4ff7" />
+</p>
 
 
 <h1 align="center">Hi, I'm Swati Verma</h1>
