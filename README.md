@@ -10,8 +10,7 @@
 
 - 📧 How to reach me: **swativerma26sv@gmail.com**
 
-- 📄 Learn more about my skills, projects, and educational background: [My Resume]([https://drive.google.com/file/d/1r7V7tkHQU48PyxqQmIEGlSSqqF5DeJXA/view?usp=sharing]))
-
+- 📄 Learn more about my skills, projects, and educational background: [My Resume](https://drive.google.com/file/d/1r7V7tkHQU48PyxqQmIEGlSSqqF5DeJXA/view?usp=sharing)
 - 🌐 Connect with me:
   <a href="https://linkedin.com/in/swati-verma26" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="swati-verma26" height="20" width="30" />
