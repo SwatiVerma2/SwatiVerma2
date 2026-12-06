@@ -8,7 +8,7 @@
   
 - 📚 Explore my GitHub for well-structured notes on various technical topics.
 
-- 📧 How to reach me: **vswati535@gmail.com**
+- 📧 How to reach me: **swativerma26sv@gmail.com**
 
 - 📄 Learn more about my skills, projects, and educational background: [My Resume](https://drive.google.com/file/d/16zkEf_KC5kUVYisd8AbqM6Gwx05urcWL/view?usp=sharing)
 
