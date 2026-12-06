@@ -1,62 +1,73 @@
 ![image](https://github.com/user-attachments/assets/24503774-bb5b-4eb2-845c-642af3d41a89)
 
 
+
 <h1 align="center">Hi, I'm Swati Verma</h1>
-<h3 align="center">I'm an aspiring DevOps Engineer with a keen interest in automating processes, improving system reliability, and enhancing continuous integration and delivery pipelines.</h3>
+<h3 align="center">Backend Engineer (SDE-1) building production-grade Java & Spring Boot systems, idempotent payment architectures, and real-time integrations—supported by hands-on DevOps and AWS experience.</h3>
 
-- 🌱 I’m currently learning **DevOps Tools and Cloud Technologies.**
-  
-- 📚 Explore my GitHub for well-structured notes on various technical topics.
-
+- 🔭 Currently working as an **SDE-1 at Valeo Health**, architecting reliable backend services across payments, digital wallets, telehealth scheduling, and live tracking.
+- 🌱 Exploring **distributed systems, high-throughput event pipelines, and GenAI integrations**.
+- 📚 Browse my repositories for structured technical notes and cloud-native projects.
+- 🌐 Portfolio: **[swativ.com](https://swativ.com)**
 - 📧 How to reach me: **swativerma26sv@gmail.com**
-
-- 📄 Learn more about my skills, projects, and educational background: [My Resume](https://drive.google.com/file/d/1r7V7tkHQU48PyxqQmIEGlSSqqF5DeJXA/view?usp=sharing)
-- 🌐 Connect with me:
+- 📄 Learn more about my experience, projects, and background: [My Resume](https://drive.google.com/file/d/1r7V7tkHQU48PyxqQmIEGlSSqqF5DeJXA/view?usp=sharing)
+- 🤝 Connect with me:
   <a href="https://linkedin.com/in/swati-verma26" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="swati-verma26" height="20" width="30" />
   </a>
-  
-<h3 align="left">Repositories and Notes:</h3>
+
+---
+
+<h3 align="left">What I've Been Building:</h3>
+
+- **Cancellations, Refunds & Wallet Ledger:** Architected an end-to-end refund engine (1,100+ cases, AED 0.9M+) across 6 payment gateways with idempotent replay, webhook sync, and an append-only FEFO digital wallet ledger[cite: 1].
+- **BookMyDoc Telehealth Engine:** Engineered an in-house scheduling platform supporting 11,825+ bookings with slot holds, multi-coach routing, timezone-aware availability, and automated notifications[cite: 1].
+- **Nurse Live Tracking & Telemetry:** Built JWT-secured live-location tracking APIs for 600+ nurses, real-time FCM push notifications, and asynchronous AWS SQS pipelines ingesting wearable biometrics[cite: 1].
+- **GenAI Document Extraction:** Replaced AWS Textract with Gemini 2.5 Flash for automated Emirates ID parsing and legacy profile backfills[cite: 1].
+
+<h3 align="left">Repositories & Notes:</h3>
 <p align="left">
- Here you'll find an extensive collection of notes covering a variety of technical subjects such as MongoDB, DevOps, and more. They serve as a valuable reference for my personal learning journey and are also designed to help others deepen their understanding of these complex topics. Whether you’re a fellow enthusiast or a curious explorer, I encourage you to browse through these notes for valuable insights.
+  Here you'll find cloud-native projects like <b>AWS-EKS AppStack</b> alongside structured notes covering Backend Engineering, Databases, and DevOps[cite: 1]. They serve as a reference for my engineering journey and are open for anyone looking to deepen their understanding[cite: 1].
   
 - Check out my <a href="https://github.com/SwatiVerma2?tab=repositories">repositories</a> for more insights.
-  
 </p>
+
+---
 
 <h3 align="left">Languages and Tools:</h3>
 
 <table style="width:100%">
   <tr>
     <td>
-      <b>Cloud & Infrastructure:</b><br/>
+      <b>Backend & Databases:</b><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/> &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" alt="spring-boot" width="40" height="40"/> &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" alt="firebase" width="40" height="40"/> &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" alt="python" width="40" height="40"/>
+    </td>
+    <td>
+      <b>Cloud & DevOps:</b><br/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="kubernetes" width="40" height="40"/> &nbsp;
       <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="40" height="40"/> &nbsp;
       <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="40" height="40"/> &nbsp;
-      <img src="https://www.vectorlogo.zone/logos/helmsh/helmsh-icon.svg" alt="helm" width="40" height="40"/>
-    </td>
-    <td>
-      <b>Programming Languages:</b><br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/> &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" alt="python" width="40" height="40"/> &nbsp;
-      <img src="https://www.vectorlogo.zone/logos/yaml/yaml-icon.svg" alt="yaml" width="40" height="40"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
     </td>
   </tr>
   <tr>
     <td>
-      <b>Version Control & CI/CD:</b><br/>
+      <b>CI/CD & Version Control:</b><br/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" alt="git" width="40" height="40"/> &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" alt="github" width="40" height="40"/> &nbsp;
-      <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> &nbsp;
-      <img src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" alt="jira" width="40" height="40"/> &nbsp;
-      <img src="https://www.vectorlogo.zone/logos/slack/slack-icon.svg" alt="slack" width="40" height="40"/>
+      <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/>
     </td>
     <td>
-      <b>Operating Systems & Databases:</b><br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
+      <b>API & Developer Tools:</b><br/>
+      <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> &nbsp;
+      <img src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" alt="jira" width="40" height="40"/> &nbsp;
+      <img src="https://www.vectorlogo.zone/logos/slack/slack-icon.svg" alt="slack" width="40" height="40"/>
     </td>
   </tr>
 </table>
