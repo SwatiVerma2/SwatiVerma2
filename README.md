@@ -10,7 +10,7 @@
 
 - 📧 How to reach me: **swativerma26sv@gmail.com**
 
-- 📄 Learn more about my skills, projects, and educational background: [My Resume]([https://drive.google.com/file/d/16zkEf_KC5kUVYisd8AbqM6Gwx05urcWL/view?usp=sharing](https://drive.google.com/file/d/1r7V7tkHQU48PyxqQmIEGlSSqqF5DeJXA/view?usp=sharing))
+- 📄 Learn more about my skills, projects, and educational background: [My Resume]([https://drive.google.com/file/d/1r7V7tkHQU48PyxqQmIEGlSSqqF5DeJXA/view?usp=sharing]))
 
 - 🌐 Connect with me:
   <a href="https://linkedin.com/in/swati-verma26" target="_blank">
